@@ -1,0 +1,159 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "palette": [
+        {
+          "slug": "filter",
+          "name": "Filter",
+          "color": "#f7f2e8"
+        },
+        {
+          "slug": "paper",
+          "name": "Paper",
+          "color": "#fffcf6"
+        },
+        {
+          "slug": "kraft",
+          "name": "Kraft",
+          "color": "#dcc59e"
+        },
+        {
+          "slug": "kraft-2",
+          "name": "Kraft 2",
+          "color": "#c9ad80"
+        },
+        {
+          "slug": "kraft-3",
+          "name": "Kraft 3",
+          "color": "#b8986a"
+        },
+        {
+          "slug": "line",
+          "name": "Line",
+          "color": "#e2d5bf"
+        },
+        {
+          "slug": "roast",
+          "name": "Roast",
+          "color": "#22170f"
+        },
+        {
+          "slug": "roast-2",
+          "name": "Roast 2",
+          "color": "#33241a"
+        },
+        {
+          "slug": "line-dark",
+          "name": "Line Dark",
+          "color": "#4a372a"
+        },
+        {
+          "slug": "ink-2",
+          "name": "Ink 2",
+          "color": "#5a4636"
+        },
+        {
+          "slug": "on-dark",
+          "name": "On Dark",
+          "color": "#f6efe4"
+        },
+        {
+          "slug": "steam",
+          "name": "Steam",
+          "color": "#b8a898"
+        },
+        {
+          "slug": "cherry",
+          "name": "Cherry",
+          "color": "#b0233f"
+        },
+        {
+          "slug": "cherry-deep",
+          "name": "Cherry Deep",
+          "color": "#8c1a31"
+        },
+        {
+          "slug": "cherry-glow",
+          "name": "Cherry Glow",
+          "color": "#ff9bb0"
+        },
+        {
+          "slug": "crema",
+          "name": "Crema",
+          "color": "#eaa94d"
+        },
+        {
+          "slug": "sky",
+          "name": "Sky",
+          "color": "#a8d3ea"
+        },
+        {
+          "slug": "sun",
+          "name": "Sun",
+          "color": "#f3c53f"
+        },
+        {
+          "slug": "mint",
+          "name": "Mint",
+          "color": "#a6dbb5"
+        },
+        {
+          "slug": "lilac",
+          "name": "Lilac",
+          "color": "#cbb6ef"
+        },
+        {
+          "slug": "coral",
+          "name": "Coral",
+          "color": "#f5a488"
+        },
+        {
+          "slug": "bean",
+          "name": "Bean",
+          "color": "#a86a38"
+        }
+      ]
+    },
+    "spacing": {
+      "blockGap": null
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "Martian Mono",
+          "slug": "martian-mono",
+          "fontFamily": "\"Martian Mono\", ui-monospace, Menlo, monospace"
+        },
+        {
+          "name": "Outfit",
+          "slug": "outfit",
+          "fontFamily": "\"Outfit\", \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "name": "Syne",
+          "slug": "syne",
+          "fontFamily": "\"Syne\", \"Arial Black\", sans-serif"
+        }
+      ]
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

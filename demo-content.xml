@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title><![CDATA[Brasswick Roasting Co.]]></title>
+  <link>https://example.org</link>
+  <description><![CDATA[A specialty coffee roaster: four coffees by the bag, two subscription boxes and a wholesale bench for cafés]]></description>
+  <language>en-US</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://example.org</wp:base_site_url>
+  <wp:base_blog_url>https://example.org</wp:base_blog_url>
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login><![CDATA[admin]]></wp:author_login>
+    <wp:author_display_name><![CDATA[Brasswick Roasting Co.]]></wp:author_display_name>
+  </wp:author>
+  <item>
+    <title><![CDATA[Brasswick Roasting Co.]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[home]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Shop coffee and subscriptions]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[shop]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Kiambu AA, light roast Kenyan coffee]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[product]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Your bag]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[cart]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[About the roastery]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[about]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Contact]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>6</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[contact]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[The Roast Log Journal]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>7</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[blog]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Why we print what we paid on every bag]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Turn over any Brasswick bag and you will find a batch number. Type it into the roast log and, under the curve, there is one line most roasters keep in a locked drawer: the price we paid the farm for that lot, per pound of green coffee, before shipping.</p>
+<p>We started printing it in 2019, the year coffee on the commodity market fell below a dollar a pound. We had signed our first direct contract the year before, and farmers were telling us, politely, that nobody could keep picking at that price. Printing ours was the least we could do, and it turned out to be the most useful thing we have ever put on a label.</p>
+
+<h2>How the price gets set</h2>
+<p>We agree a price with each farm before the harvest, not after the coffee lands. It starts from how the lot cupped last year and what it costs the farm to grow, pick and process it, and only then looks at the market. If a lot tastes better than we expected, the farm gets a quality bonus on the next contract. If the market falls, our price does not fall with it.</p>
+<p>Last year the average across all twelve partner farms was $5.10 a pound, about 2.4 times the commodity price on the day we signed. Our lowest was $3.85, for the Brazilian half of the Foundry Blend. Our highest was $9.40, for a natural Ethiopian micro-lot that went to Bench subscribers in March.</p>
+
+<figure>
+  <blockquote>
+    <p>When you tell people the number, they stop asking whether it is fair trade and start asking whether it is enough. That is the right question.</p>
+  </blockquote>
+  <figcaption>Wanjiru Kamau, chair of the Kiambu farmers' cooperative</figcaption>
+</figure>
+
+<h2>What $5.10 a pound buys</h2>
+<p>A pound of green coffee roasts down to about thirteen ounces, a little more than one 340 g bag. So on a $17 bag of the Pair, roughly $5.10 goes back to the farm. The rest, in rough numbers, covers:</p>
+<ul>
+  <li>Freight, import and warehousing, about $1.40</li>
+  <li>The bag, the label and the one-way valve, about $0.90</li>
+  <li>Roasting, cupping and packing, mostly wages, about $5.20</li>
+  <li>Free shipping to your door, about $2.60</li>
+  <li>What is left to keep the lights on in the foundry and Mabel running</li>
+</ul>
+<p>We publish that split too, once a year, in the same journal you are reading. Nobody has asked us to. It keeps us honest about the line we can move, which is the farm's.</p>
+
+<h3>Why not just say "direct trade"</h3>
+<p>Because the phrase has no definition anyone enforces. Two roasters can both call a coffee direct trade and pay prices a dollar apart. A number is harder to argue with, and easier for you to compare. If another roaster prints theirs, read it next to ours.</p>
+<p>Next month I fly to Huila to cup the new harvest at Finca La Loma. The price for that lot is already agreed. You will find it on the roast log in February, under the curve, where it always is.</p>
+<p><em>Teo Marchetti, green buyer and co-founder</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Teo Marchetti, our green buyer, on why every Brasswick roast log lists the price we paid the farm, how we set it before harvest, and what $5.10 a pound buys.]]></excerpt:encoded>
+    <wp:post_id>8</wp:post_id>
+    <wp:post_date><![CDATA[2026-11-16 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-11-16 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[what-we-paid]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/what-we-paid.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A sack of green coffee from Kenya beside a $5.10 per pound price tag and a sprig of coffee cherries]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[How to read the roast log on your label]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Every Brasswick bag has a batch number printed under the roast date. Type it into the roast log on our site and you get the curve your coffee was roasted on: two lines, a shaded band and four numbered dots. I record every batch Mabel roasts, and I have been asked more than once what any of it means. So here is batch 0412, the Kiambu AA on the bench this month, one dot at a time.</p>
+
+<h2>The two lines</h2>
+<p>The solid amber line is bean temperature, read by a probe sitting in the pile of beans as they tumble in the drum. The dashed pink line is the rate of rise: how many degrees the beans are gaining each minute. If the amber line is where the roast is, the pink line is where it is heading. Most of my attention on a Monday morning goes to the pink one.</p>
+
+<h2>The four dots</h2>
+<ol>
+  <li><strong>Turning point, 1:32 at 92 °C.</strong> We charge 12.0 kilos of green coffee into a hot drum. The cold beans pull the probe temperature down until, a minute and a half in, they start to warm faster than they cool the drum. That low point is the turning point. Hit it too early and the drum was too cool; too late and it was too hot.</li>
+  <li><strong>Yellowing, 4:03 at 150 °C.</strong> The beans go from grassy green to straw yellow and start to smell like bread. The water inside them is mostly gone, and browning begins.</li>
+  <li><strong>First crack, 8:31 at 196 °C.</strong> The beans pop, audibly, like slow popcorn. Steam and gas are breaking the cell walls. From here the coffee is drinkable, and every second changes it.</li>
+  <li><strong>Drop, 10:24 at 205 °C.</strong> I open the door and the beans pour into the cooling tray, where a fan and a stirring arm bring them to room temperature in four minutes.</li>
+</ol>
+
+<h2>The shaded band</h2>
+<p>The band between first crack and drop is development time: 1:53 on this batch, or about 18 percent of the whole roast. That one number does more to the flavor than any other. Shorter, and a Kenyan like this tastes sharp and grassy. Longer, and the blackcurrant goes jammy, then flat, then tastes like any other dark coffee. For our light roasts I aim between 16 and 20 percent.</p>
+
+<figure>
+  <blockquote>
+    <p>A smooth curve is not a goal in itself. But a bumpy one almost always tastes bumpy.</p>
+  </blockquote>
+  <figcaption>Nadia Okafor, head roaster</figcaption>
+</figure>
+
+<h2>The rest of the log</h2>
+<p>Under the curve you will find three more lines. Weight in and out: 12.0 kg became 10.3 kg, a loss of about 14 percent, mostly water. Priya's cupping score for the batch, taken before lunch on roast day. And the price we paid the farm, per pound of green coffee, which Teo will explain in his own post.</p>
+<p>Notice that the pink line never stops falling. It starts near 30 degrees a minute and ends near 4. If it flattens or turns back up near the end, the coffee usually tastes baked. Mabel's heavy drum makes that line easy to keep smooth, which is most of why we still roast on her.</p>
+<p>Next time you open a bag, look up its batch. If you taste something you love, tell me the number. I keep every log.</p>
+<p><em>Nadia Okafor, head roaster and co-founder</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Four numbers tell you most of what happened in the drum. Nadia walks through batch 0412 of the Kiambu AA, from turning point to drop.]]></excerpt:encoded>
+    <wp:post_id>9</wp:post_id>
+    <wp:post_date><![CDATA[2026-09-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-09-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[reading-the-roast-log]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/reading-the-roast-log.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A roast curve that dips, then climbs through four numbered dots, crossed by a falling dashed pink line]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Day 5 to day 21: why your bag arrives resting]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Once a month or so someone writes to Ruth to say their new bag tastes thin, or sour, or "like it is not finished." Nine times out of ten the bag is on day three or four off roast, and the honest answer is that it is not finished. It is resting. This is the most common question I get as quality lead, so here is the long answer.</p>
+
+<h2>What is happening inside the bag</h2>
+<p>Roasting drives a lot of carbon dioxide into a coffee bean. For the first few days after roasting, the beans push that gas out steadily. That is why your bag has a one-way valve on the front: the gas gets out, the air does not get in. Squeeze a day-three bag and you can smell it through the valve.</p>
+<p>The trouble starts when you brew. Gas still trapped in the grounds bubbles up as soon as hot water hits them, and those bubbles keep water away from the coffee. The water rushes past without picking up much flavor. You get a cup that is sharp at the front and empty in the middle. Light roasts like ours are dense and hold their gas longer than dark ones, so they need longer to settle.</p>
+
+<h2>The window on your label</h2>
+<p>Every Brasswick label has a freshness bar printed under the roast date, split into three parts:</p>
+<ul>
+  <li><strong>Day 0 to 5, resting.</strong> Fine for espresso if you like it bright, too lively for most pour-overs.</li>
+  <li><strong>Day 5 to 21, peak.</strong> The gas has mostly gone and the flavors are all there. Open it now.</li>
+  <li><strong>Day 21 to 28, still good.</strong> A little quieter each day. Brew it a touch finer to make up for it.</li>
+</ul>
+<p>After four weeks we will not sell a bag, and we would rather you did not drink one. That is why we roast on Monday, ship on Tuesday, and never keep a warehouse of roasted coffee. Your bag lands around day three, so it can finish resting on your counter instead of in ours.</p>
+
+<figure>
+  <blockquote>
+    <p>Fresh is not the same as freshest. A bag at day nine almost always beats the same bag at day two.</p>
+  </blockquote>
+  <figcaption>Priya Ramanathan, quality lead</figcaption>
+</figure>
+
+<h2>What to do on day three</h2>
+<p>If you have finished your last bag and the new one is still resting, you have three options. One: drink it anyway, with a longer bloom. Pour twice the coffee's weight in water, wait a full 60 seconds instead of 30, and give it a stir. Two: use it for espresso or a moka pot, where pressure pushes past the gas. Three: switch to the Pair, so the second bag is ready by the time the first is gone.</p>
+<p>At the lab we tested the Kiambu AA every day from day one to day thirty last spring. It cupped 85.5 on day two, 88.25 on day nine, and 86.75 on day twenty-five. The curve looks like the bar on your label because the bar came from that curve.</p>
+<p>So when your bag arrives, read the date, set it on the counter, and give it the weekend. It is worth the wait.</p>
+<p><em>Priya Ramanathan, quality lead</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Light roasts need a few days to let go of their gas. Priya explains the freshness window on every label, and when to open the bag.]]></excerpt:encoded>
+    <wp:post_id>10</wp:post_id>
+    <wp:post_date><![CDATA[2026-08-17 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-08-17 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[why-bags-rest]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/why-bags-rest.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Three coffee bags over a 28-day timeline, labeled day 3 resting, day 9 peak and day 21 still good]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[How we score a coffee, one line of the cupping form at a time]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Last Tuesday the new harvest of Hambela Wamena arrived from Ethiopia: forty bags of natural-process coffee from the Guji highlands, sixty kilos each. Before a single kilo went near Mabel, it went to the cupping table at the back of the lab. Every coffee we buy, and every batch we roast, gets scored on the same paper form. This one came out at 89.75, the highest we have given a Hambela. Here is how a number like that gets made.</p>
+
+<h2>The setup</h2>
+<p>Cupping is the most boring way to brew coffee, on purpose. No filter, no machine, nothing to hide behind. For each coffee we weigh 8.25 grams of fresh grounds into five identical glass bowls, pour 150 ml of water at 93 °C over each, and start a timer. At four minutes a crust of grounds has floated to the top. We break it with the back of a spoon, lean in and smell, then skim the foam off. From about minute eight we taste, slurping loudly from a spoon so the coffee sprays across the whole tongue, and keep tasting as it cools. A coffee that is lovely hot and dull at room temperature is telling you something.</p>
+
+<h2>The form, line by line</h2>
+<p>We use the Specialty Coffee Association's 100-point form. Most lines run from 6 to 10 in quarter points, and in practice anything worth buying lives between 7.5 and 9.</p>
+<ul>
+  <li><strong>Fragrance and aroma</strong>: dry grounds, then the wet crust. Hambela: blueberry jam and jasmine, 8.75.</li>
+  <li><strong>Flavor</strong>: what the slurp tastes like, all at once. Blueberry, cacao nib and something like black tea, 8.75.</li>
+  <li><strong>Aftertaste</strong>: what stays once you spit. A little short this year, 8.25.</li>
+  <li><strong>Acidity</strong>: how bright, and whether the brightness is pleasant. Juicy rather than sharp, 8.50.</li>
+  <li><strong>Body</strong>: weight in the mouth. Round and silky, 8.25.</li>
+  <li><strong>Balance</strong>: whether all of the above agree with each other, 8.50.</li>
+  <li><strong>Uniformity, clean cup and sweetness</strong>: two points per bowl that tastes like the others, has no off flavor, and is sweet. Five out of five on all three, 30.</li>
+  <li><strong>Overall</strong>: the honest line, whether you want another cup. Yes, 8.75.</li>
+</ul>
+<p>Defects come off the total. The Hambela had none.</p>
+
+<figure>
+  <blockquote>
+    <p>The number is for comparing two coffees on one morning. The notes in the margin are what we actually buy on.</p>
+  </blockquote>
+  <figcaption>Priya Ramanathan, quality lead</figcaption>
+</figure>
+
+<h2>What gets to the bench</h2>
+<p>Three people cup every arrival blind: Nadia, Teo and me. Nothing scoring under 85 goes on the bench as a single origin. Once a coffee is in, the same form follows every Monday batch, scored before lunch, and a batch that falls more than a point below its arrival score does not ship. It happens about twice a year.</p>
+<p>Bench subscribers can try it themselves: our quarterly online cupping sends five sample bags and a blank form, and we cup together on a video call. The next one is in September, and the Hambela will be on the table. The Bench is <a href="{theme:url:/shop/}#boxes">in the shop</a>.</p>
+<p><em>Priya Ramanathan, quality lead</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[The new Hambela landed last week and scored 89.75. Priya walks through the cupping form line by line, and what it takes for a coffee to reach the bench.]]></excerpt:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-29 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-29 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[the-cupping-form]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/the-cupping-form.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Three cupping bowls and a spoon beside a filled-in form that scores Hambela Wamena 89.75]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Forty shots at Low Water: a training day, start to finish]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Low Water Café sits on the corner of Fourth and Columbia in downtown Olympia, two blocks from the water it is named for. Dev Aranda opened it in 2019 and switched to the Foundry Blend last spring. In April he wrote to say his shots tasted great at 7 AM and sour by noon, and that his three baristas each had a different theory why. So on a Tuesday morning I drove down with a grinder, two scales, a refractometer and a notebook.</p>
+
+<h2>7:00: watch first, touch nothing</h2>
+<p>The first hour I just stood at the end of the bar and wrote things down. Doses ranged from 17.2 to 19.1 grams. Nobody was weighing the shot out, only timing it. The grinder sat right beside the steam wand, and by the morning rush its burrs were warm to the touch. Every one of those things changes how a shot tastes, and none of them was anyone's fault. Nobody had shown them.</p>
+
+<h2>9:30: one recipe, written down</h2>
+<p>When the rush eased, Dev closed the bar for ninety minutes and we pulled shots together. Forty of them, in the end. We changed one thing at a time and tasted every shot, all four of us, with a spoon.</p>
+<ul>
+  <li>Dose: 18.0 grams, every time, weighed in the basket.</li>
+  <li>Yield: 39.6 grams in the cup, a ratio of 1 to 2.2. Longer than most espresso, because the Foundry Blend's orange peel only shows up when you let it run.</li>
+  <li>Time: 28 seconds, give or take two. Time is the result, not the target. If the dose and yield are right and the shot runs fast, grind finer.</li>
+  <li>Temperature: 93.5 °C on the group head, one degree hotter than they had it.</li>
+</ul>
+<p>Shot thirty-one was the one. Hazelnut up front, milk chocolate through the middle, and a clean orange finish that held up in a cortado. We wrote it on a recipe card and taped it to the grinder hopper.</p>
+
+<figure>
+  <blockquote>
+    <p>I thought we needed a new machine. We needed a scale and someone to tell us to use it.</p>
+  </blockquote>
+  <figcaption>Dev Aranda, owner, Low Water Café</figcaption>
+</figure>
+
+<h2>The noon problem</h2>
+<p>The sour shots at lunch were the grinder. As the burrs heat up through a busy morning, the same setting grinds coarser, the shot runs faster, and it tastes sour. The fix was not a new grinder. It was a rule: weigh one shot every half hour, and if it comes in under 26 seconds, go one step finer. We also moved the grinder a foot away from the steam wand, which took two minutes and a drill.</p>
+
+<h2>What every account gets</h2>
+<p>This is the same day every wholesale account gets when it opens with us, and a busy bar like Dev's gets me back each quarter. I call two weeks later to ask how the card is holding up. At Low Water it was still taped to the hopper, with one note added in pen: "Mondays, grind one finer. New bag." They were right about that too.</p>
+<p>If your bar has a noon problem of its own, <a href="{theme:url:/contact/}">book a tasting</a> and I will bring the scales.</p>
+<p><em>Owen Tran, wholesale and training</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[What happens when Owen brings a grinder, a scale and a notebook to a café bar in Olympia on a Tuesday morning.]]></excerpt:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date><![CDATA[2026-05-11 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-05-11 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[forty-shots-at-low-water]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/forty-shots-at-low-water.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[An espresso seen from above beside a taped-up recipe card, 18 grams in, 39.6 grams out, 28 seconds]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Packing for 3,800 subscribers, one Tuesday at a time]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>When subscriptions started in 2021 there were 140 of you, and I packed every box by hand on a folding table next to Mabel. I wrote the addresses in marker. One Tuesday I sent a bag of decaf to a man in Duluth who had asked, very clearly, for anything but decaf. He still subscribes, and he still brings it up.</p>
+<p>Today there are 3,800 of you across all fifty states, on weekly, fortnightly and four-weekly boxes, and every one of those boxes leaves the foundry on a Tuesday. On a big week that is a little over a thousand boxes. Here is how the day goes.</p>
+
+<h2>Sunday night: the list locks</h2>
+<p>At 11:59 PM on Sunday your account stops taking changes for the week. By midnight I have one list: who gets what, whole bean or ground, which grind, and where it is going. Nadia gets the totals by coffee, so she knows how many kilos of each to roast at six the next morning.</p>
+
+<h2>Monday: roast, cup, rest</h2>
+<p>Everything you get on Tuesday was green on Monday morning. Nadia roasts in twelve-kilo batches, and Priya cups a sample of every batch before lunch. A batch that does not taste right does not ship, which happens about twice a year. The rest cools in lined bins overnight, because a bag sealed too soon puffs up like a pillow.</p>
+
+<h2>Tuesday: the line</h2>
+<p>Four of us run the packing line from 6:30. It is three tables and a scale, not a machine:</p>
+<ol>
+  <li>Jonah weighs each bag to 340 grams and drops in the one-way valve.</li>
+  <li>Lucia seals it and stamps the roast date and batch number on the label.</li>
+  <li>I match bags to boxes against the list and add the tasting card and roast log.</li>
+  <li>Marcus tapes, prints the label and stacks boxes on pallets by carrier.</li>
+</ol>
+<p>A good line does about 160 boxes an hour. The grinder for ground-to-order bags is the slow part, so we start those first. By 1:30 the floor is mostly pallets.</p>
+
+<figure>
+  <blockquote>
+    <p>The truck comes at two. It has never once waited for us, and it never will.</p>
+  </blockquote>
+  <figcaption>Ruth Ellingboe, subscriptions</figcaption>
+</figure>
+
+<h2>Why Tuesday</h2>
+<p>We ship on Tuesday so your coffee is never in a box over a weekend. Most of you get it on Thursday or Friday, around day three off roast, when it still needs a couple of days of rest. Ship on a Friday and it sits in a sorting center until Monday, going stale in the dark.</p>
+<p>If something goes wrong, write to me. I answer every email the same day, usually from the packing line, and usually with a new bag on the next Tuesday's truck. You can change your next box in your account until Sunday night, or look at <a href="{theme:url:/shop/}#boxes">the boxes</a> if it is time for the Pair.</p>
+<p><em>Ruth Ellingboe, subscriptions</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Ruth on the packing line, the 2 PM truck, and why your box never sits in a warehouse over the weekend.]]></excerpt:encoded>
+    <wp:post_id>13</wp:post_id>
+    <wp:post_date><![CDATA[2026-03-23 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-03-23 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[tuesday-packing]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/tuesday-packing.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Six boxes stacked on a pallet, addressed to cities from Tacoma to Brooklyn, beside a round TUE stamp]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Ten winters with Mabel]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Teo and I bought Mabel at an estate auction in Portland in January 2016. She was a fifteen-kilo drum roaster built in 1962, painted a red that had gone the color of brick, with a seized bearing, a cracked burner manifold and a family of wrens living in the chimney. We paid less for her than we paid for the truck that brought her up the I-5. This is our tenth winter together, and every bag of Brasswick coffee you have ever opened came out of her drum.</p>
+
+<h2>The first winter</h2>
+<p>The rebuild took four months in the back bay of the old foundry. A retired machinist from Fife named Walt Brandt came by every Saturday, mostly to tell us what we were doing wrong. Between us we:</p>
+<ul>
+  <li>pressed out and replaced both drum bearings, which had not been greased since the Nixon years;</li>
+  <li>swapped the cracked manifold for a new gas train, the one part of her that is not original;</li>
+  <li>stripped and repainted the body in the cherry red you see on our labels;</li>
+  <li>wired in two thermocouples, one in the bean pile and one in the exhaust, so we could log every roast.</li>
+</ul>
+<p>Her first batch after the rebuild was a Brazilian natural, on April 11, 2016. It was underdeveloped and tasted like peanuts. Her second was better.</p>
+
+<h2>What she is bad at</h2>
+<p>Mabel is slow. A modern roaster her size heats up in fifteen minutes. She takes forty-five, which is why I am at the foundry at 5:15 on Monday mornings with the lights still off. She cannot change heat quickly either: turn the gas down and the bean temperature keeps climbing for another twenty seconds while her heavy cast-iron drum lets go of what it holds.</p>
+<p>For the first year this drove me mad. I would cut the gas at the right moment and still overshoot first crack. My roast logs from 2016 are full of notes in capital letters.</p>
+
+<figure>
+  <blockquote>
+    <p>You do not steer her. You tell her where you are going two minutes before you want to get there.</p>
+  </blockquote>
+  <figcaption>Walt Brandt, machinist, Saturday mornings, 2016</figcaption>
+</figure>
+
+<h2>What she is good at</h2>
+<p>That same heavy drum is why we roast on her. Because she holds heat so steadily, the rate of rise falls in a long smooth line instead of crashing and flicking up at the end. That smooth line is most of what makes a light roast taste sweet rather than sour or flat. Newer roasters can do it too, with a lot of software. Mabel does it with iron.</p>
+<p>She has also made me a better roaster. Because I cannot correct a mistake quickly, I have learned to plan a roast before the beans go in: charge temperature, when to cut the gas, when to open the airflow. Every Monday I write the plan for each batch on a card and tape it to her control box. Most weeks she follows it.</p>
+
+<h2>The next ten</h2>
+<p>We roasted 41 tonnes on Mabel last year, about as much as she can roast without someone working a night shift. When we outgrow her, we will buy a second roaster and put it beside her, not in her place. Walt made us promise that in 2016, and he still checks.</p>
+<p><em>Nadia Okafor, head roaster and co-founder</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[We rebuilt a 1962 drum roaster in the winter of 2016 and have roasted every bag on her since. Nadia on what Mabel has taught us about patience.]]></excerpt:encoded>
+    <wp:post_id>14</wp:post_id>
+    <wp:post_date><![CDATA[2026-02-09 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-02-09 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[ten-winters-with-mabel]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/ten-winters-with-mabel.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A red 1962 drum roaster with Mabel on its nameplate, its chute leading to a round tray of dark beans]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+</channel>
+</rss>

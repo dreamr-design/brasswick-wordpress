@@ -1,0 +1,16 @@
+/*
+Theme Name: Brasswick
+Theme URI: https://dreamr-design.github.io/dreamr-web/themes/coffee-roaster/preview
+Author: Dreamr
+Author URI: https://dreamr-design.github.io/dreamr-web
+Description: A specialty coffee roaster: four coffees by the bag, two subscription boxes and a wholesale bench for cafés
+Version: 1.0.0
+Requires at least: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: coffee-roaster
+Tags: full-site-editing, block-patterns, editor-style, custom-colors, blog
+*/
+
+/* The theme's styles are assets/css/styles.css, which functions.php enqueues. */
