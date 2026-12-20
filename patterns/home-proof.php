@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: 4.9 out of 5, across 2,140 subscriber reviews.
- * Slug: coffee-roaster/home-proof
- * Categories: coffee-roaster
+ * Slug: brasswick/home-proof
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

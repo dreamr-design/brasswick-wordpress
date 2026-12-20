@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Your espresso, dialed in by the people who roasted it.
- * Slug: coffee-roaster/home-wholesale
- * Categories: coffee-roaster
+ * Slug: brasswick/home-wholesale
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

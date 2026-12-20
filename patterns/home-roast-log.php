@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Every batch gets a log. You get a copy.
- * Slug: coffee-roaster/home-roast-log
- * Categories: coffee-roaster
+ * Slug: brasswick/home-roast-log
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

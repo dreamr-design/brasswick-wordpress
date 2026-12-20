@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the roastery: Brasswick by the numbers
- * Slug: coffee-roaster/about-numbers
- * Categories: coffee-roaster
+ * Slug: brasswick/about-numbers
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

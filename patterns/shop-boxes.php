@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shop coffee and subscriptions: Never run out. Never settle on just one.
- * Slug: coffee-roaster/shop-boxes
- * Categories: coffee-roaster
+ * Slug: brasswick/shop-boxes
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

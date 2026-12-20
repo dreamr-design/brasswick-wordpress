@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shop coffee and subscriptions: Four coffees, two boxes, one very old roaster.
- * Slug: coffee-roaster/shop-page-hero
- * Categories: coffee-roaster
+ * Slug: brasswick/shop-page-hero
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

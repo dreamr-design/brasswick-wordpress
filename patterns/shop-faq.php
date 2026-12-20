@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shop coffee and subscriptions: The fine print, in plain words.
- * Slug: coffee-roaster/shop-faq
- * Categories: coffee-roaster
+ * Slug: brasswick/shop-faq
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

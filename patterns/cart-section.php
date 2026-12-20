@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Your bag: Kiambu AA
- * Slug: coffee-roaster/cart-section
- * Categories: coffee-roaster
+ * Slug: brasswick/cart-section
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

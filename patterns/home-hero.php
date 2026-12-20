@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Roasted Monday. Brewing Saturday.
- * Slug: coffee-roaster/home-hero
- * Categories: coffee-roaster
+ * Slug: brasswick/home-hero
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

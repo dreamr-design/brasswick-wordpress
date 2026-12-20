@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Footer
- * Slug: coffee-roaster/footer
- * Categories: coffee-roaster
+ * Slug: brasswick/footer
+ * Categories: brasswick
  * Block Types: core/template-part/footer
  * Inserter: no
  */

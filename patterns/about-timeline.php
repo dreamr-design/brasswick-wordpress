@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the roastery: Twelve years, one batch at a time.
- * Slug: coffee-roaster/about-timeline
- * Categories: coffee-roaster
+ * Slug: brasswick/about-timeline
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

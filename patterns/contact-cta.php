@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Contact: Rather just taste it?
- * Slug: coffee-roaster/contact-cta
- * Categories: coffee-roaster
+ * Slug: brasswick/contact-cta
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

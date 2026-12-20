@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Your first bag ships Tuesday.
- * Slug: coffee-roaster/home-cta
- * Categories: coffee-roaster
+ * Slug: brasswick/home-cta
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

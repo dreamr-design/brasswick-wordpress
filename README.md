@@ -6,9 +6,9 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/themes/coffee-roaster/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
-  <a href="https://github.com/dreamr-design/coffee-roaster-wordpress"><img src="https://img.shields.io/badge/format-WordPress-b0233f" alt="format: WordPress"></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-b0233f" alt="version: 1.0.0">
+  <a href="https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
+  <a href="https://github.com/dreamr-design/brasswick-wordpress"><img src="https://img.shields.io/badge/format-WordPress-b0233f" alt="format: WordPress"></a>
+  <img src="https://img.shields.io/badge/version-0.1.0-b0233f" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-b0233f" alt="license: free"></a>
   <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-b0233f" alt="more themes: Dreamr"></a>
 </p>
@@ -16,9 +16,9 @@
 
 Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/themes/coffee-roaster/preview
+Live demo: https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview
 
-Source repo: https://github.com/dreamr-design/coffee-roaster-wordpress
+Source repo: https://github.com/dreamr-design/brasswick-wordpress
 
 <!-- theme:callout -->
 
@@ -32,13 +32,13 @@ Source repo: https://github.com/dreamr-design/coffee-roaster-wordpress
 In your WordPress admin (6.6 or later), go to Appearance, Themes, Add New, Upload Theme, and upload the zip of this repo. Or copy the folder into your site's themes folder:
 
 ```
-cp -R coffee-roaster-wordpress wp-content/themes/coffee-roaster
+cp -R brasswick-wordpress wp-content/themes/brasswick
 ```
 
 Activate it in Appearance, Themes, or with WP-CLI:
 
 ```
-wp theme activate coffee-roaster
+wp theme activate brasswick
 ```
 
 Import the pages and the sample posts from `demo-content.xml` in Tools, Import, WordPress, or with WP-CLI:

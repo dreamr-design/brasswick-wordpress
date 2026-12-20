@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Timed so the bag opens at its best.
- * Slug: coffee-roaster/home-how
- * Categories: coffee-roaster
+ * Slug: brasswick/home-how
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

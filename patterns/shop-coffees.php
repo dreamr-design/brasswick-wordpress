@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shop coffee and subscriptions: By the bag, light to medium
- * Slug: coffee-roaster/shop-coffees
- * Categories: coffee-roaster
+ * Slug: brasswick/shop-coffees
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

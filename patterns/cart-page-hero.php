@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Your bag: Three things for Monday's roast.
- * Slug: coffee-roaster/cart-page-hero
- * Categories: coffee-roaster
+ * Slug: brasswick/cart-page-hero
+ * Categories: brasswick
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"page-hero page-hero\u002d\u002dshort"} -->

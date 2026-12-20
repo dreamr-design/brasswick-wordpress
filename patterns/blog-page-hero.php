@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: The Roast Log Journal: Notes from the bench, written between batches.
- * Slug: coffee-roaster/blog-page-hero
- * Categories: coffee-roaster
+ * Slug: brasswick/blog-page-hero
+ * Categories: brasswick
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"page-hero"} -->

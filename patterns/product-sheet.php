@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Kiambu AA, light roast Kenyan coffee: The first farmers we ever signed with.
- * Slug: coffee-roaster/product-sheet
- * Categories: coffee-roaster
+ * Slug: brasswick/product-sheet
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

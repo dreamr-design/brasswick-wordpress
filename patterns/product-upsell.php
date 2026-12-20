@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Kiambu AA, light roast Kenyan coffee: Put it in the Pair and it is $17.
- * Slug: coffee-roaster/product-upsell
- * Categories: coffee-roaster
+ * Slug: brasswick/product-upsell
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

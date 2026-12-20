@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: The Roast Log Journal: blog-section
- * Slug: coffee-roaster/blog-section
- * Categories: coffee-roaster
+ * Slug: brasswick/blog-section
+ * Categories: brasswick
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"section section\u002d\u002dflush","ariaLabel":"Latest posts"} -->

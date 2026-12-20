@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the roastery: We started with a one-kilo roaster and a lot of burnt...
- * Slug: coffee-roaster/about-page-hero
- * Categories: coffee-roaster
+ * Slug: brasswick/about-page-hero
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

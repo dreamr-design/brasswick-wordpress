@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: A journal entry: blog-post-post
- * Slug: coffee-roaster/blog-post-post
- * Categories: coffee-roaster
+ * Slug: brasswick/blog-post-post
+ * Categories: brasswick
  */
 ?>
 <!-- wp:group {"tagName":"article","className":"post"} -->

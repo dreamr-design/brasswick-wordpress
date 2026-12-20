@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the roastery: From a garage in Hilltop to a foundry on the water.
- * Slug: coffee-roaster/about-story
- * Categories: coffee-roaster
+ * Slug: brasswick/about-story
+ * Categories: brasswick
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"section section\u002d\u002dflush","ariaLabel":"From a garage in Hilltop to a foundry on the water."} -->

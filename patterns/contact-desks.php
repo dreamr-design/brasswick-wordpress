@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Contact: Every note goes to the person who can fix it.
- * Slug: coffee-roaster/contact-desks
- * Categories: coffee-roaster
+ * Slug: brasswick/contact-desks
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

@@ -3,7 +3,7 @@
  * Brasswick: the theme's functions. The templates are block markup; everything that
  * changes per request or per setting is filled here.
  *
- * @package coffee-roaster
+ * @package brasswick
  */
 
 /**
@@ -11,7 +11,7 @@
  *
  * @return array
  */
-function coffee_roaster_settings() {
+function brasswick_settings() {
 	return array(
 		'chatsy_agent_id' => array(
 			'default' => '',
@@ -30,44 +30,44 @@ function coffee_roaster_settings() {
  * @param string $key The setting key.
  * @return string
  */
-function coffee_roaster_setting( $key ) {
-	$settings = coffee_roaster_settings();
+function brasswick_setting( $key ) {
+	$settings = brasswick_settings();
 	return isset( $settings[ $key ] ) ? (string) get_theme_mod( $key, $settings[ $key ]['default'] ) : '';
 }
 
 /**
  * The editor canvas loads the theme's stylesheet and fonts, so it looks like the site
  */
-function coffee_roaster_setup() {
+function brasswick_setup() {
 	add_theme_support( 'editor-styles' );
 	add_editor_style( array( 'assets/css/styles.css', 'https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap' ) );
 }
-add_action( 'after_setup_theme', 'coffee_roaster_setup' );
+add_action( 'after_setup_theme', 'brasswick_setup' );
 
 /**
  * The pattern category every section pattern of this theme sits in
  */
-function coffee_roaster_patterns() {
-	register_block_pattern_category( 'coffee-roaster', array( 'label' => 'Brasswick' ) );
+function brasswick_patterns() {
+	register_block_pattern_category( 'brasswick', array( 'label' => 'Brasswick' ) );
 }
-add_action( 'init', 'coffee_roaster_patterns' );
+add_action( 'init', 'brasswick_patterns' );
 
 /**
  * The stylesheet and main.js on every page
  */
-function coffee_roaster_assets() {
+function brasswick_assets() {
 	$version = wp_get_theme()->get( 'Version' );
-	wp_enqueue_style( 'coffee-roaster', get_theme_file_uri( 'assets/css/styles.css' ), array(), $version );
-	wp_enqueue_script( 'coffee-roaster', get_theme_file_uri( 'assets/js/main.js' ), array(), $version, array( 'strategy' => 'defer' ) );
+	wp_enqueue_style( 'brasswick', get_theme_file_uri( 'assets/css/styles.css' ), array(), $version );
+	wp_enqueue_script( 'brasswick', get_theme_file_uri( 'assets/js/main.js' ), array(), $version, array( 'strategy' => 'defer' ) );
 }
-add_action( 'wp_enqueue_scripts', 'coffee_roaster_assets' );
+add_action( 'wp_enqueue_scripts', 'brasswick_assets' );
 // The theme's header carries its own skip link
 remove_action( 'wp_enqueue_scripts', 'wp_enqueue_block_template_skip_link' );
 
 /**
  * The head lines: fonts, icons and any service loader
  */
-function coffee_roaster_head() {
+function brasswick_head() {
 	?>
 <link rel="icon" href="<?php echo esc_url( get_theme_file_uri( 'assets/img/favicon.svg' ) ); ?>" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,31 +75,31 @@ function coffee_roaster_head() {
 <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 	<?php
 }
-add_action( 'wp_head', 'coffee_roaster_head' );
+add_action( 'wp_head', 'brasswick_head' );
 
 /**
  * The service scripts before </body>
  */
-function coffee_roaster_footer() {
+function brasswick_footer() {
 	?>
-<?php if ( coffee_roaster_setting( 'chatsy_agent_id' ) ) : ?>
-<script src="https://cdn.jsdelivr.net/npm/chatsy@latest/dist/chatsy.min.js" data-agent-id="<?php echo esc_attr( coffee_roaster_setting( 'chatsy_agent_id' ) ); ?>" data-button-background-color="#b0233f" data-button-text-color="#FFFFFF"></script>
+<?php if ( brasswick_setting( 'chatsy_agent_id' ) ) : ?>
+<script src="https://cdn.jsdelivr.net/npm/chatsy@latest/dist/chatsy.min.js" data-agent-id="<?php echo esc_attr( brasswick_setting( 'chatsy_agent_id' ) ); ?>" data-button-background-color="#b0233f" data-button-text-color="#FFFFFF"></script>
 <?php endif; ?>
-<?php if ( coffee_roaster_setting( 'slapform_form_id' ) ) : ?>
+<?php if ( brasswick_setting( 'slapform_form_id' ) ) : ?>
 <script src="https://cdn.jsdelivr.net/npm/slapform@latest/dist/slapform.min.js" defer></script>
 <?php endif; ?>
 	<?php
 }
-add_action( 'wp_footer', 'coffee_roaster_footer' );
+add_action( 'wp_footer', 'brasswick_footer' );
 
 /**
  * The Customizer's Services section: every service setting, under Appearance, Customize
  *
  * @param WP_Customize_Manager $wp_customize The Customizer.
  */
-function coffee_roaster_customize_register( $wp_customize ) {
+function brasswick_customize_register( $wp_customize ) {
 	$wp_customize->add_section(
-		'coffee_roaster_services',
+		'brasswick_services',
 		array(
 			'title'       => 'Services',
 			'description' => 'The services this theme ships with. Leave a setting empty to turn its service off.',
@@ -117,7 +117,7 @@ function coffee_roaster_customize_register( $wp_customize ) {
 		array(
 			'label'       => 'Chatsy agent id',
 			'description' => 'Chatsy agent id. Create a free AI chat agent at https://chatsy.ai, paste its id here, and a chat button appears on every page. Leave empty for no chat button.',
-			'section'     => 'coffee_roaster_services',
+			'section'     => 'brasswick_services',
 			'type'        => 'text',
 		)
 	);
@@ -133,12 +133,12 @@ function coffee_roaster_customize_register( $wp_customize ) {
 		array(
 			'label'       => 'Slapform form id',
 			'description' => 'Slapform form id. Create a free form at https://slapform.com and paste its id here; every form on the site then delivers to your inbox with spam protection.',
-			'section'     => 'coffee_roaster_services',
+			'section'     => 'brasswick_services',
 			'type'        => 'text',
 		)
 	);
 }
-add_action( 'customize_register', 'coffee_roaster_customize_register' );
+add_action( 'customize_register', 'brasswick_customize_register' );
 
 /**
  * Fill the placeholders block markup carries, on every render, so a Customizer change shows at once
@@ -146,14 +146,14 @@ add_action( 'customize_register', 'coffee_roaster_customize_register' );
  * @param string $content A block's rendered markup.
  * @return string
  */
-function coffee_roaster_fill( $content ) {
+function brasswick_fill( $content ) {
 	if ( false === strpos( $content, '{theme:' ) ) {
 		return $content;
 	}
-	$content = preg_replace_callback( '/\{theme:if:([a-z_]+)\}(.*?)\{theme:endif\}/s', 'coffee_roaster_fill_if', $content );
-	return preg_replace_callback( '/\{theme:([a-z-]+)(?::([^{}]*))?\}/', 'coffee_roaster_fill_token', $content );
+	$content = preg_replace_callback( '/\{theme:if:([a-z_]+)\}(.*?)\{theme:endif\}/s', 'brasswick_fill_if', $content );
+	return preg_replace_callback( '/\{theme:([a-z-]+)(?::([^{}]*))?\}/', 'brasswick_fill_token', $content );
 }
-add_filter( 'render_block', 'coffee_roaster_fill' );
+add_filter( 'render_block', 'brasswick_fill' );
 
 /**
  * Keep an if-block's body when its setting is set
@@ -161,8 +161,8 @@ add_filter( 'render_block', 'coffee_roaster_fill' );
  * @param array $match The setting key and the body.
  * @return string
  */
-function coffee_roaster_fill_if( $match ) {
-	return coffee_roaster_setting( $match[1] ) ? $match[2] : '';
+function brasswick_fill_if( $match ) {
+	return brasswick_setting( $match[1] ) ? $match[2] : '';
 }
 
 /**
@@ -171,11 +171,11 @@ function coffee_roaster_fill_if( $match ) {
  * @param array $match The kind and its argument.
  * @return string
  */
-function coffee_roaster_fill_token( $match ) {
+function brasswick_fill_token( $match ) {
 	$arg = isset( $match[2] ) ? $match[2] : '';
 	switch ( $match[1] ) {
 		case 'config':
-			return esc_attr( coffee_roaster_setting( $arg ) );
+			return esc_attr( brasswick_setting( $arg ) );
 		case 'url':
 			return esc_url( home_url( $arg ) );
 		case 'asset':
@@ -185,9 +185,9 @@ function coffee_roaster_fill_token( $match ) {
 		case 'site-name':
 			return esc_html( get_bloginfo( 'name' ) );
 		case 'current':
-			return coffee_roaster_current( $arg );
+			return brasswick_current( $arg );
 		case 'post':
-			return coffee_roaster_post( $arg );
+			return brasswick_post( $arg );
 	}
 	return $match[0];
 }
@@ -198,7 +198,7 @@ function coffee_roaster_fill_token( $match ) {
  * @param string $path The link's site path.
  * @return string
  */
-function coffee_roaster_current( $path ) {
+function brasswick_current( $path ) {
 	$request = isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '/';
 	$here    = untrailingslashit( (string) wp_parse_url( $request, PHP_URL_PATH ) );
 	$there   = untrailingslashit( (string) wp_parse_url( home_url( $path ), PHP_URL_PATH ) );
@@ -212,7 +212,7 @@ function coffee_roaster_current( $path ) {
  * @param string $field title, url, date, description, cover or alt.
  * @return string
  */
-function coffee_roaster_post( $field ) {
+function brasswick_post( $field ) {
 	switch ( $field ) {
 		case 'title':
 			return esc_html( get_the_title() );
@@ -242,9 +242,9 @@ function coffee_roaster_post( $field ) {
  *
  * @param WP_Query $query The query about to run.
  */
-function coffee_roaster_posts_per_page( $query ) {
+function brasswick_posts_per_page( $query ) {
 	if ( ! is_admin() && $query->is_main_query() && $query->is_home() ) {
 		$query->set( 'posts_per_page', 6 );
 	}
 }
-add_action( 'pre_get_posts', 'coffee_roaster_posts_per_page' );
+add_action( 'pre_get_posts', 'brasswick_posts_per_page' );

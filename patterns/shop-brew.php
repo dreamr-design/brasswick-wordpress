@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Shop coffee and subscriptions: Start with what is on your counter.
- * Slug: coffee-roaster/shop-brew
- * Categories: coffee-roaster
+ * Slug: brasswick/shop-brew
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

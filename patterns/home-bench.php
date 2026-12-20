@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Home: Four coffees, roasted to taste like where they grew.
- * Slug: coffee-roaster/home-bench
- * Categories: coffee-roaster
+ * Slug: brasswick/home-bench
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

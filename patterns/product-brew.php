@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Kiambu AA, light roast Kenyan coffee: How we brew this one.
- * Slug: coffee-roaster/product-brew
- * Categories: coffee-roaster
+ * Slug: brasswick/product-brew
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the roastery: The people behind the bag.
- * Slug: coffee-roaster/about-team
- * Categories: coffee-roaster
+ * Slug: brasswick/about-team
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Your bag: From green to your door in five days.
- * Slug: coffee-roaster/cart-route
- * Categories: coffee-roaster
+ * Slug: brasswick/cart-route
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

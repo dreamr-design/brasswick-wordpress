@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the roastery: Come taste with us.
- * Slug: coffee-roaster/about-cta
- * Categories: coffee-roaster
+ * Slug: brasswick/about-cta
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

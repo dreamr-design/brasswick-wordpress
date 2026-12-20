@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Contact: Write to the roastery. Ruth answers the same day.
- * Slug: coffee-roaster/contact-page-hero
- * Categories: coffee-roaster
+ * Slug: brasswick/contact-page-hero
+ * Categories: brasswick
  */
 ?>
 <!-- wp:group {"tagName":"section","className":"page-hero"} -->

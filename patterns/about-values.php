@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: About the roastery: Four things we will not bend on.
- * Slug: coffee-roaster/about-values
- * Categories: coffee-roaster
+ * Slug: brasswick/about-values
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

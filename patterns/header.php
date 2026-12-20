@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Header
- * Slug: coffee-roaster/header
- * Categories: coffee-roaster
+ * Slug: brasswick/header
+ * Categories: brasswick
  * Block Types: core/template-part/header
  * Inserter: no
  */

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Contact: Leave a note on the bench
- * Slug: coffee-roaster/contact-write
- * Categories: coffee-roaster
+ * Slug: brasswick/contact-write
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->

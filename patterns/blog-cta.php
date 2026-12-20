@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: The Roast Log Journal: Taste what we write about.
- * Slug: coffee-roaster/blog-cta
- * Categories: coffee-roaster
+ * Slug: brasswick/blog-cta
+ * Categories: brasswick
  */
 ?>
 <!-- wp:html -->
