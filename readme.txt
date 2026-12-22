@@ -11,7 +11,7 @@ A specialty coffee roaster: four coffees by the bag, two subscription boxes and 
 
 Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview
+Live demo: https://dreamrdesign.com/websites/brasswick/preview
 
 == Installation ==
 
@@ -23,4 +23,4 @@ Live demo: https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview
 
 == Copyright ==
 
-Brasswick WordPress theme, by Dreamr (https://dreamr-design.github.io/dreamr-web). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
+Brasswick WordPress theme, by Dreamr (https://dreamrdesign.com). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
